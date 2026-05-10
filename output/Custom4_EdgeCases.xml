@@ -1,0 +1,32 @@
+<!--
+AST Structure:
+OBJECT
+  KEY: "emptyObject"
+  VALUE: OBJECT
+  KEY: "emptyArray"
+  VALUE: ARRAY
+  KEY: "nestedEmpties"
+  VALUE: OBJECT
+      KEY: "box1"
+      VALUE: OBJECT
+      KEY: "box2"
+      VALUE: ARRAY
+      KEY: "box3"
+      VALUE: ARRAY
+          ITEM[0]: OBJECT
+          ITEM[1]: OBJECT
+          ITEM[2]: ARRAY
+-->
+<root>
+  <emptyObject/>
+  <emptyArray/>
+  <nestedEmpties>
+    <box1/>
+    <box2/>
+    <box3>
+      <item/>
+      <item/>
+      <item/>
+    </box3>
+  </nestedEmpties>
+</root>

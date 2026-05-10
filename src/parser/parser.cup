@@ -1,0 +1,80 @@
+package parser;
+
+import java_cup.runtime.*;
+import ast.*;
+import java.util.LinkedHashMap;
+import java.util.List;
+import java.util.ArrayList;
+import java.util.AbstractMap;
+
+parser code {:
+    public void syntax_error(Symbol cur_token) {
+        System.err.println("Error: unexpected token '" + 
+            (cur_token.value != null ? cur_token.value : sym.terminalNames[cur_token.sym]) + 
+            "' at line " + (cur_token.left + 1) + ", column " + (cur_token.right + 1));
+        System.exit(1);
+    }
+    
+    public void unrecovered_syntax_error(Symbol cur_token) throws java.lang.Exception {
+        // Will be called when parser can't recover. It calls syntax_error anyway.
+        syntax_error(cur_token);
+    }
+:}
+
+terminal LBRACE, RBRACE, LBRACK, RBRACK, COLON, COMMA;
+terminal TRUE, FALSE, NULL;
+terminal String STRING_LITERAL;
+terminal String NUMBER_LITERAL;
+
+non terminal JsonNode value;
+non terminal JsonObject object;
+non terminal JsonArray array;
+non terminal LinkedHashMap<String, JsonNode> members;
+non terminal AbstractMap.SimpleEntry<String, JsonNode> pair;
+non terminal List<JsonNode> elements;
+
+start with value;
+
+value ::= object:o {: RESULT = o; :}
+        | array:a {: RESULT = a; :}
+        | STRING_LITERAL:s {: RESULT = new JsonString(s); :}
+        | NUMBER_LITERAL:n {: RESULT = new JsonNumber(n); :}
+        | TRUE {: RESULT = new JsonBoolean(true); :}
+        | FALSE {: RESULT = new JsonBoolean(false); :}
+        | NULL {: RESULT = new JsonNull(); :}
+        ;
+
+object ::= LBRACE RBRACE {: RESULT = new JsonObject(); :}
+         | LBRACE members:m RBRACE {: RESULT = new JsonObject(m); :}
+         ;
+
+members ::= pair:p {: 
+              LinkedHashMap<String, JsonNode> m = new LinkedHashMap<>(); 
+              m.put(p.getKey(), p.getValue()); 
+              RESULT = m; 
+          :}
+          | members:m COMMA pair:p {: 
+              m.put(p.getKey(), p.getValue()); 
+              RESULT = m; 
+          :}
+          ;
+
+pair ::= STRING_LITERAL:s COLON value:v {: 
+           RESULT = new AbstractMap.SimpleEntry<>(s, v); 
+       :}
+       ;
+
+array ::= LBRACK RBRACK {: RESULT = new JsonArray(); :}
+        | LBRACK elements:e RBRACK {: RESULT = new JsonArray(e); :}
+        ;
+
+elements ::= value:v {: 
+               List<JsonNode> l = new ArrayList<>(); 
+               l.add(v); 
+               RESULT = l; 
+           :}
+           | elements:e COMMA value:v {: 
+               e.add(v); 
+               RESULT = e; 
+           :}
+           ;

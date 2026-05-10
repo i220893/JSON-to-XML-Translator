@@ -1,0 +1,9 @@
+<!--
+AST Structure:
+OBJECT
+  KEY: "comparison"
+  VALUE: STRING("3 < 5 & 7 > 2")
+-->
+<root>
+  <comparison>3 &lt; 5 &amp; 7 &gt; 2</comparison>
+</root>

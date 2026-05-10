@@ -1,0 +1,19 @@
+<!--
+AST Structure:
+OBJECT
+  KEY: "marks"
+  VALUE: ARRAY
+      ITEM[0]: NUMBER(10)
+      ITEM[1]: NUMBER(20)
+      ITEM[2]: NUMBER(30)
+  KEY: "items"
+  VALUE: ARRAY
+-->
+<root>
+  <marks>
+    <item>10</item>
+    <item>20</item>
+    <item>30</item>
+  </marks>
+  <items/>
+</root>

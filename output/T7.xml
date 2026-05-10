@@ -1,0 +1,15 @@
+<!--
+AST Structure:
+OBJECT
+  KEY: "id"
+  VALUE: NUMBER(10)
+  KEY: "price"
+  VALUE: NUMBER(99.50)
+  KEY: "temperature"
+  VALUE: NUMBER(-3)
+-->
+<root>
+  <id>10</id>
+  <price>99.50</price>
+  <temperature>-3</temperature>
+</root>

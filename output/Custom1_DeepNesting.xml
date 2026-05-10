@@ -1,0 +1,32 @@
+<!--
+AST Structure:
+OBJECT
+  KEY: "level1"
+  VALUE: OBJECT
+      KEY: "level2"
+      VALUE: OBJECT
+          KEY: "level3"
+          VALUE: OBJECT
+              KEY: "level4"
+              VALUE: OBJECT
+                  KEY: "level5"
+                  VALUE: OBJECT
+                      KEY: "isDeep"
+                      VALUE: BOOLEAN(true)
+                      KEY: "secret"
+                      VALUE: STRING("You found me!")
+-->
+<root>
+  <level1>
+    <level2>
+      <level3>
+        <level4>
+          <level5>
+            <isDeep>true</isDeep>
+            <secret>You found me!</secret>
+          </level5>
+        </level4>
+      </level3>
+    </level2>
+  </level1>
+</root>

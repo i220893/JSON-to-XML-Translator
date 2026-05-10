@@ -1,0 +1,12 @@
+<!--
+AST Structure:
+OBJECT
+  KEY: "editedAt"
+  VALUE: NULL
+  KEY: "published"
+  VALUE: BOOLEAN(false)
+-->
+<root>
+  <editedAt/>
+  <published>false</published>
+</root>

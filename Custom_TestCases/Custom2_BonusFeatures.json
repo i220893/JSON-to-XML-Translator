@@ -1,0 +1,14 @@
+{
+  "equation": "x < y & z > w",
+  "astronomy": {
+    "massOfEarth": 5.972e24,
+    "planksConstant": 6.626E-34,
+    "temperature": -273.15
+  },
+  "greetings": {
+    "japanese": "\u3053\u3093\u306B\u3061\u306F",
+    "arabic": "\u0645\u0631\u062d\u0628\u0627",
+    "emoji": "\u2728"
+  },
+  "dialogue": "He said, \"Is it < 5?\""
+}

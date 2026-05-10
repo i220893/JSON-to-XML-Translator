@@ -1,0 +1,12 @@
+{
+  "mixedBag": [
+    42,
+    "Hello World",
+    false,
+    null,
+    {
+      "nestedId": 99
+    },
+    [1, 2, 3]
+  ]
+}

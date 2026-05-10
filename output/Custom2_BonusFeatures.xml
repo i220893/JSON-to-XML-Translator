@@ -1,0 +1,38 @@
+<!--
+AST Structure:
+OBJECT
+  KEY: "equation"
+  VALUE: STRING("x < y & z > w")
+  KEY: "astronomy"
+  VALUE: OBJECT
+      KEY: "massOfEarth"
+      VALUE: NUMBER(5.972e24)
+      KEY: "planksConstant"
+      VALUE: NUMBER(6.626E-34)
+      KEY: "temperature"
+      VALUE: NUMBER(-273.15)
+  KEY: "greetings"
+  VALUE: OBJECT
+      KEY: "japanese"
+      VALUE: STRING("?????")
+      KEY: "arabic"
+      VALUE: STRING("?????")
+      KEY: "emoji"
+      VALUE: STRING("?")
+  KEY: "dialogue"
+  VALUE: STRING("He said, "Is it < 5?"")
+-->
+<root>
+  <equation>x &lt; y &amp; z &gt; w</equation>
+  <astronomy>
+    <massOfEarth>5.972e24</massOfEarth>
+    <planksConstant>6.626E-34</planksConstant>
+    <temperature>-273.15</temperature>
+  </astronomy>
+  <greetings>
+    <japanese>?????</japanese>
+    <arabic>?????</arabic>
+    <emoji>?</emoji>
+  </greetings>
+  <dialogue>He said, "Is it &lt; 5?"</dialogue>
+</root>

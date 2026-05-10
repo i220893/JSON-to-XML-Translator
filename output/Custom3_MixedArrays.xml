@@ -1,0 +1,33 @@
+<!--
+AST Structure:
+OBJECT
+  KEY: "mixedBag"
+  VALUE: ARRAY
+      ITEM[0]: NUMBER(42)
+      ITEM[1]: STRING("Hello World")
+      ITEM[2]: BOOLEAN(false)
+      ITEM[3]: NULL
+      ITEM[4]: OBJECT
+          KEY: "nestedId"
+          VALUE: NUMBER(99)
+      ITEM[5]: ARRAY
+          ITEM[0]: NUMBER(1)
+          ITEM[1]: NUMBER(2)
+          ITEM[2]: NUMBER(3)
+-->
+<root>
+  <mixedBag>
+    <item>42</item>
+    <item>Hello World</item>
+    <item>false</item>
+    <item/>
+    <item>
+      <nestedId>99</nestedId>
+    </item>
+    <item>
+      <item>1</item>
+      <item>2</item>
+      <item>3</item>
+    </item>
+  </mixedBag>
+</root>

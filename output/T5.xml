@@ -1,0 +1,12 @@
+<!--
+AST Structure:
+OBJECT
+  KEY: "quote"
+  VALUE: STRING("He said "Hello"")
+  KEY: "tabbed"
+  VALUE: STRING("A	B")
+-->
+<root>
+  <quote>He said "Hello"</quote>
+  <tabbed>A	B</tabbed>
+</root>

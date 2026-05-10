@@ -1,0 +1,28 @@
+<!--
+AST Structure:
+OBJECT
+  KEY: "library"
+  VALUE: OBJECT
+      KEY: "books"
+      VALUE: ARRAY
+          ITEM[0]: OBJECT
+              KEY: "title"
+              VALUE: STRING("Book A")
+              KEY: "authors"
+              VALUE: ARRAY
+                  ITEM[0]: STRING("Ali")
+                  ITEM[1]: STRING("Sara")
+-->
+<root>
+  <library>
+    <books>
+      <item>
+        <title>Book A</title>
+        <authors>
+          <item>Ali</item>
+          <item>Sara</item>
+        </authors>
+      </item>
+    </books>
+  </library>
+</root>

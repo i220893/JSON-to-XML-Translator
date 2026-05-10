@@ -1,0 +1,20 @@
+<!--
+AST Structure:
+OBJECT
+  KEY: "name"
+  VALUE: STRING("Ali")
+  KEY: "quote"
+  VALUE: STRING("He said "Hello"")
+  KEY: "path"
+  VALUE: STRING("C:\Users\Ali")
+  KEY: "line"
+  VALUE: STRING("First
+Second")
+-->
+<root>
+  <name>Ali</name>
+  <quote>He said "Hello"</quote>
+  <path>C:\Users\Ali</path>
+  <line>First
+Second</line>
+</root>
